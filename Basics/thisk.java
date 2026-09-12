@@ -1,10 +1,10 @@
 public class thisk {
     public static void main(String[] args) {
-        Student s1 = new Student();
-        Student s2 = new Student("Abhishek");
-        Student s3 = new Student("Aniket", 21);
-        Student s4 = new Student("Rohan", 22, 101);
-        Student s5 = new Student("Aditya", 28, 102, "IITG");
+        Stnd s1 = new Stnd();
+        Stnd s2 = new Stnd("Abhishek");
+        Stnd s3 = new Stnd("Aniket", 21);
+        Stnd s4 = new Stnd("Rohan", 22, 101);
+        Stnd s5 = new Stnd("Aditya", 28, 102, "IITG");
 
         System.out.println(s1.name);
         System.out.println(s2.age);
@@ -15,29 +15,29 @@ public class thisk {
 
 }
 
-class Student {
+class Stnd {
     String name;
     int age;
     int rollNum;
     String college;
 
-    Student() {
+    Stnd() {
         this("Unknown");
     }
 
-    Student(String name) {
+    Stnd(String name) {
         this(name, 0);
     }
 
-    Student(String name, int age) {
+    Stnd(String name, int age) {
         this(name, age, 0);
     }
 
-    Student(String name, int age, int rollNum) {
+    Stnd(String name, int age, int rollNum) {
         this(name, age, rollNum, "LNCTS");
     }
 
-    Student(String name, int age, int rollNum, String college) {
+    Stnd(String name, int age, int rollNum, String college) {
         this.name = name;
         this.age = age;
         this.rollNum = rollNum;

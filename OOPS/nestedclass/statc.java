@@ -9,7 +9,6 @@ public class statc {
         Outer.Inner inner = new Outer.Inner(outer);
 
         inner.fun();
-        inner.fun2();
     }
 }
 

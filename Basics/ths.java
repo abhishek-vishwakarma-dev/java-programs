@@ -1,7 +1,7 @@
 public class ths {
     public static void main(String[] args) {
-        Student s1 = new Student("Abhishek", 20, 240, "LNCTS");
-        Student s2 = new Student();
+        Stdt s1 = new Stdt("Abhishek", 20, 240, "LNCTS");
+        Stdt s2 = new Stdt();
 
         System.out.println(s1.name);
         System.out.println(s1.age);
@@ -16,17 +16,17 @@ public class ths {
 
 }
 
-class Student {
+class Stdt {
     String name;
     int age;
     int rollNum;
     String college;
 
-    Student() {
+    Stdt() {
 
     }
 
-    Student(String name, int age, int rollNum, String college) {
+    Stdt(String name, int age, int rollNum, String college) {
         this.name = name;
         this.age = age;
         this.rollNum = rollNum;

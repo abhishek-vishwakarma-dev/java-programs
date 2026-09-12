@@ -9,35 +9,35 @@ public class ab {
         // ec.start();
         // ec.accelerate();
         // ec.brake();
-        // }
+    }
+}
+
+interface Car {
+    void start();
+
+    void accelerate();
+
+    void brake();
+}
+
+class FuelCar implements Car {
+
+    @Override
+    public void start() {
+        System.out.println("Fuel car is started");
+
     }
 
-    interface Car {
-        void start();
-
-        void accelerate();
-
-        void brake();
+    @Override
+    public void accelerate() {
+        System.out.println("Fuel car is accelerating");
     }
 
-    class FuelCar implements Car {
-
-        @Override
-        public void start() {
-            System.out.println("Fuel car is started");
-
-        }
-
-        @Override
-        public void accelerate() {
-            System.out.println("Fuel car is accelerating");
-        }
-
-        @Override
-        public void brake() {
-            System.out.println("Fuel car is stopping");
-        }
+    @Override
+    public void brake() {
+        System.out.println("Fuel car is stopping");
     }
+}
 
 class ElectricCar implements Car {
 

@@ -1,29 +1,19 @@
 public class sc {
     public static void main(String[] args) {
-        Student s1 = new Student();
-        Student s2 = new Student();
+        Stndt s1 = new Stndt();
 
         s1.name = "Abhishek";
         s1.age = 20;
         s1.rollNumber = 240;
         s1.college = "LNCTS";
-
-        s2.name = "Aniket";
-        s2.age = 21;
-        s2.rollNumber = 240;
-        s2.college = "LNCTS";
-
         s1.markAttendence();
-        s2.markAttendence();
-
         s1.print();
-        s2.print();
 
     }
 
 }
 
-class Student {
+class Stndt {
     String name;
     int age;
     int rollNumber;

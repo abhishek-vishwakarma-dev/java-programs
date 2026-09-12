@@ -3,7 +3,7 @@ public class poly {
         Animal a = new Animal();
         a.Sound();
 
-        Animal a1 = new Dog();
+        Animal a1 = new Lion();
         a1.Sound();
 
         Animal a2 = new Cat();
@@ -19,7 +19,7 @@ class Animal {
     }
 }
 
-class Dog extends Animal {
+class Lion extends Animal {
     @Override
     void Sound() {
         System.out.println("Dog barks");

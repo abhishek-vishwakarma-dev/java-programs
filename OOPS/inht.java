@@ -1,6 +1,6 @@
-public class inhertn {
+public class inht {
     public static void main(String[] args) {
-        EngineeringStudent es = new EngineeringStudent("Abhishek", 20, 240, "LNCTS");
+        ES es = new ES("Abhishek", 20, 240, "LNCTS");
         es.print();
 
     }
@@ -27,10 +27,10 @@ class St {
     }
 }
 
-class EngineeringStudent extends St {
+class ES extends St {
     String college;
 
-    EngineeringStudent(String name, int age, int rollNumber, String college) {
+    ES(String name, int age, int rollNumber, String college) {
         super(name, age, rollNumber, college);
         this.college = college;
     }

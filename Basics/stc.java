@@ -1,12 +1,12 @@
 public class stc {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Sdn s1 = new Sdn();
         s1.name = "Abhishek";
         s1.age = 20;
         s1.rollNum = 240;
 
         System.out.println(
-                s1.name + " , " + s1.age + " , " + s1.rollNum + " , " + Student.college + " , " + Student.grade);
+                s1.name + " , " + s1.age + " , " + s1.rollNum + " , " + Sdn.college + " , " + Sdn.grade);
 
         Random r1 = new Random(3.14);
         System.out.println(r1.PI);
@@ -14,7 +14,7 @@ public class stc {
 
 }
 
-class Student {
+class Sdn {
     String name;
     int age;
     int rollNum;

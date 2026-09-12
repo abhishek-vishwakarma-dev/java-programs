@@ -13,7 +13,7 @@ public class inh {
 
         es.attendLab();
         es.markAttendance();
-        System.out.println(es.name + " , " + es.age + " , " + es.rollNumber + " , " + es.college);
+        System.out.println(es.name + " , " + es.age + " , " + " , " + es.college);
 
     }
 
