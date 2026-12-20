@@ -8,29 +8,28 @@ My current goal is to strengthen my Core Java fundamentals and gradually move to
 
 ---
 
-## 🎯 Learning Progress
+## 📚 Learning Progress
 
-Here is a record of the Java concepts I have studied and practised.
+Here is a day-wise record of the Java concepts I have studied and practised.
 
-| Day | Topic | Folder |
+| Day | Topic | Files |
 |---|---|---|
-| 01 | Basics – Variables, Loops & Conditionals | [Basics](./Basics) |
-| 02 | Wrapper Classes & Autoboxing | [WrapperClasses](./WrapperClasses) |
-| 03 | Object Class Methods – `toString()`, `equals()`, `hashCode()` | [Object Class](./Object%20Class) |
-| 04 | Enum Basics | [Enum](./Enum) |
-| 05 | Immutable Classes | [Immutable](./Immutable) |
-| 06 | OOP – Inheritance, Polymorphism & Abstraction | [OOPS](./OOPS) |
-| 07 | Strings | [Strings](./Strings) |
-| 08 | Interfaces | [Interface](./Interface) |
-| 09 | Generics | [Generics](./Generics) |
-| 10 | Java Collections Framework | [Collection Frameworks](./Collection%20Frameworks) |
-| 11 | Functional Interfaces & Consumer Interface | [Functional Interface](./Functional%20Interface) |
-| 12 | Java Stream API & Stream Operations | [Stream](./Stream) |
-| 13 | Optional Class – Handling Possible Absence of Values | Coming soon |
+| 01 | Basics – Variables, Loops & Conditionals | 📁 [Basics](./Basics) |
+| 02 | Wrapper Classes & Autoboxing | 📁 [WrapperClasses](./WrapperClasses) |
+| 03 | Object Class Methods – `toString()`, `equals()`, `hashCode()` | 📁 [Object Class](./Object%20Class) |
+| 04 | Enum Basics | 📁 [Enum](./Enum) |
+| 05 | Immutable Classes | 📁 [Immutable](./Immutable) |
+| 06 | OOP – Inheritance, Polymorphism & Abstraction | 📁 [OOPS](./OOPS) |
+| 07 | Strings | 📁 [Strings](./Strings) |
+| 08 | Interfaces | 📁 [Interface](./Interface) |
+| 09 | Generics | 📁 [Generics](./Generics) |
+| 10 | Java Collections Framework | 📁 [Collection Frameworks](./Collection%20Frameworks) |
+| 11 | Functional Interfaces – Consumer Interface | 📁 [Functional Interface](./Functional%20Interface) |
+| 12 | Java Stream API & Stream Operations | 📁 [Stream](./Stream) |
 
 ---
 
-## 📚 Concepts Covered
+## 💻 Concepts Covered
 
 ### Core Java
 - Variables, Data Types and Operators
@@ -64,7 +63,6 @@ Here is a record of the Java concepts I have studied and practised.
 - Lambda Expressions
 - Stream API
 - Stream Operations
-- Optional Class
 
 ---
 
@@ -89,8 +87,7 @@ Here is a record of the Java concepts I have studied and practised.
 
 ## 🚀 What's Next?
 
-I will continue learning and practising Java, focusing on:
-
+- Optional Class
 - Exception Handling
 - File Handling
 - Multithreading
