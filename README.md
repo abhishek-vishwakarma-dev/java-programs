@@ -1,77 +1,113 @@
-# ☕ Java Programs & Learning Journey
+# Java Learning Journey ☕
 
-Welcome to my **Java Programs** repository! 👋
+Welcome to my Java Learning Repository!
 
-This repository documents my journey of learning **Core Java**, from fundamental programming concepts to Object-Oriented Programming and beyond.
+I'm documenting my Java learning journey by writing, practising, and implementing Java concepts through hands-on programs and examples.
 
-I use this repository to practise coding, strengthen my problem-solving skills, and track my progress as I work towards becoming a **Java Backend Developer**.
-
----
-
-## 📚 Learning Progress
-
-Here is a day-wise record of the Java concepts I have studied and practised.
-
-| Day | Topic | Files |
-|:---:|---|---|
-| 01 | Basics – Variables, Loops & Conditionals | [📂 Basics](./Basics) |
-| 02 | Wrapper Classes & Autoboxing | [📂 WrapperClasses](./WrapperClasses) |
-| 03 | Object Class Methods – `toString()`, `equals()`, `hashCode()` | [📂 Object Class](./Object%20Class) |
-| 04 | Enum Basics | [📂 Enum](./Enum) |
-| 05 | Immutable Classes | [📂 Immutable](./Immutable) |
-| 06 | OOP – Inheritance, Polymorphism & Abstraction | [📂 OOPS](./OOPS) |
-| 07 | Strings | [📂 Strings](./Strings) |
-| 08 | Interfaces | [📂 Interface](./Interface) |
-| 09 | Generics | [📂 Generics](./Generics) |
-| 10 | Java Collections Framework | [📂 Collection Frameworks](./Collection%20Frameworks) |
+My current goal is to strengthen my Core Java fundamentals and gradually move towards becoming a **Java Backend Developer**.
 
 ---
 
-## 🛠️ Tech Stack
+## 🎯 Learning Progress
 
-- ☕ **Java** – JDK 17+
-- 🧑‍💻 **IDE** – VS Code
-- 🌿 **Version Control** – Git
-- 🐙 **Code Hosting** – GitHub
+Here is a record of the Java concepts I have studied and practised.
 
----
-
-## 🎯 My Learning Goals
-
-- [ ] Master Core Java fundamentals.
-- [ ] Strengthen Object-Oriented Programming concepts.
-- [ ] Learn the Java Collections Framework.
-- [ ] Practise Data Structures and Algorithms using Java.
-- [ ] Build 8+ Java mini projects.
-- [ ] Learn SQL, JDBC and Spring Boot.
-- [ ] Prepare for internships and campus placements.
-
----
-
-## 🚀 Projects
-
-I am also building separate Java mini projects to apply the concepts I learn.
-
-👉 [Explore My Java Projects](https://github.com/abhishek-vishwakarma-dev/core-java-projects)
+| Day | Topic | Folder |
+|---|---|---|
+| 01 | Basics – Variables, Loops & Conditionals | [Basics](./Basics) |
+| 02 | Wrapper Classes & Autoboxing | [WrapperClasses](./WrapperClasses) |
+| 03 | Object Class Methods – `toString()`, `equals()`, `hashCode()` | [Object Class](./Object%20Class) |
+| 04 | Enum Basics | [Enum](./Enum) |
+| 05 | Immutable Classes | [Immutable](./Immutable) |
+| 06 | OOP – Inheritance, Polymorphism & Abstraction | [OOPS](./OOPS) |
+| 07 | Strings | [Strings](./Strings) |
+| 08 | Interfaces | [Interface](./Interface) |
+| 09 | Generics | [Generics](./Generics) |
+| 10 | Java Collections Framework | [Collection Frameworks](./Collection%20Frameworks) |
+| 11 | Functional Interfaces & Consumer Interface | [Functional Interface](./Functional%20Interface) |
+| 12 | Java Stream API & Stream Operations | [Stream](./Stream) |
+| 13 | Optional Class – Handling Possible Absence of Values | Coming soon |
 
 ---
 
-## 📈 Learning Philosophy
+## 📚 Concepts Covered
 
-I believe in learning by doing. Instead of only studying theory, I try to write code, solve problems, build projects, and regularly upload my progress.
+### Core Java
+- Variables, Data Types and Operators
+- Loops and Conditional Statements
+- Methods and Method Overloading
+- Constructors and Constructor Overloading
+- `this` and `super` keywords
+- Static and Final Keywords
+- Access Modifiers and Packages
 
-This repository will continue to grow as I learn new concepts and improve my programming skills.
+### Object-Oriented Programming
+- Encapsulation
+- Inheritance
+- Polymorphism
+- Abstraction
+- Method Overriding
+- Interfaces
+
+### Advanced Core Java
+- Wrapper Classes
+- Autoboxing and Unboxing
+- Object Class Methods
+- Enum
+- Immutable Classes
+- Generics
+- Collections Framework
+
+### Java Functional Programming
+- Functional Interfaces
+- Consumer Interface
+- Lambda Expressions
+- Stream API
+- Stream Operations
+- Optional Class
+
+---
+
+## 🛠️ Technologies & Tools
+
+- **Language:** Java
+- **IDE:** Visual Studio Code
+- **Version Control:** Git & GitHub
+- **JDK:** Java 26
+
+---
+
+## 📈 My Learning Approach
+
+- Learning Java concepts step by step.
+- Writing code for every concept.
+- Practising with hands-on examples.
+- Organising programs into separate folders.
+- Maintaining this repository to track my progress.
+
+---
+
+## 🚀 What's Next?
+
+I will continue learning and practising Java, focusing on:
+
+- Exception Handling
+- File Handling
+- Multithreading
+- JDBC
+- SQL and Database Connectivity
+- Spring Framework and Spring Boot
 
 ---
 
 ## 👨‍💻 About Me
 
-**Abhishek Vishwakarma**
+I'm an aspiring **Java Backend Developer** passionate about programming and software development.
 
-🎓 B.Tech CSE '29 | LNCT&S Bhopal  
-☕ Java & DSA Learner  
-💻 Aspiring Backend Developer
+Currently focused on mastering Core Java and building a strong foundation for backend development.
 
-🐙 **GitHub:** [@abhishek-vishwakarma-dev](https://github.com/abhishek-vishwakarma-dev)
+**Learning every day. Coding every day. Improving every day.**
 
-**Learning every day. Building step by step.** 🚀
+---
+
+⭐ If you find this repository helpful, feel free to explore it!
