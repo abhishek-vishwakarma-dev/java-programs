@@ -10,7 +10,7 @@ My current goal is to strengthen my Core Java fundamentals and gradually move to
 
 ## 📚 Learning Progress
 
-Here is a day-wise record of the Java concepts I have studied and practised.
+Here is a record of the Java concepts I have studied and practised.
 
 | Day | Topic | Files |
 |---|---|---|
@@ -26,6 +26,8 @@ Here is a day-wise record of the Java concepts I have studied and practised.
 | 10 | Java Collections Framework | 📁 [Collection Frameworks](./Collection%20Frameworks) |
 | 11 | Functional Interfaces – Consumer Interface | 📁 [Functional Interface](./Functional%20Interface) |
 | 12 | Java Stream API & Stream Operations | 📁 [Stream](./Stream) |
+| 13 | Optional Class – Handling Null Values | 📁 [Optional class](./Optional%20class) |
+| 14 | Parallel Stream – Concurrent Data Processing | 📁 [Parallel Stream](./Parallel%20Stream) |
 
 ---
 
@@ -56,6 +58,7 @@ Here is a day-wise record of the Java concepts I have studied and practised.
 - Immutable Classes
 - Generics
 - Collections Framework
+- Optional Class
 
 ### Java Functional Programming
 - Functional Interfaces
@@ -63,6 +66,7 @@ Here is a day-wise record of the Java concepts I have studied and practised.
 - Lambda Expressions
 - Stream API
 - Stream Operations
+- Parallel Streams
 
 ---
 
@@ -87,7 +91,6 @@ Here is a day-wise record of the Java concepts I have studied and practised.
 
 ## 🚀 What's Next?
 
-- Optional Class
 - Exception Handling
 - File Handling
 - Multithreading
