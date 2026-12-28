@@ -28,9 +28,6 @@ public class Demo2 {
         // using another collection
         Set<Integer> set8 = new LinkedHashSet<>(List.of(1, 2, 3, 4, 5, 6, 7));
 
-        System.out.println(
-                set + "," + set2 + "," + set3 + "," + set4 + "," + set5 + "," + set6 + "," + set7 + "," + set8);
-
     }
 
 }

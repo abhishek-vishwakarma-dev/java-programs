@@ -1,18 +1,25 @@
 public class Demo {
     public static void main(String[] args) {
-        Multiplication m = new Multiplication();
-        int multi = m.Calculate(5, 4);
-        System.out.println(multi);
+
+        // Addition a = new Addition();
+        // int s = a.calculate(5, 10);
+        // System.out.println(s);
+
+        Calculator c = (a, b) -> a + b;
+        int sum = c.calculate(3, 10);
+        System.out.println(sum);
+
     }
 }
 
+@FunctionalInterface
 interface Calculator {
-    int Calculate(int a, int b);
+    int calculate(int a, int b);
 }
 
-class Multiplication implements Calculator {
+class Addition implements Calculator {
     @Override
-    public int Calculate(int a, int b) {
-        return a * b;
+    public int calculate(int a, int b) {
+        return a + b;
     }
 }

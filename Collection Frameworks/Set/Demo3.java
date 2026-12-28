@@ -6,7 +6,7 @@ public class Demo3 {
 
         TreeSet<Integer> set = new TreeSet<>();
 
-        Set<Integer> set2 = new TreeSet<>();
+        // Set<Integer> set2 = new TreeSet<>();
 
         set.add(80);
         set.add(60);

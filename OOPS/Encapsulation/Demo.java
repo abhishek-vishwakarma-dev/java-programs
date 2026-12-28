@@ -1,6 +1,6 @@
 //Enscapsulation
 
-public class enc {
+public class Demo {
     public static void main(String[] args) {
         BankAccount ba = new BankAccount();
         ba.deposit(5000);

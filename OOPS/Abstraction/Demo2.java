@@ -1,4 +1,4 @@
-public class abst {
+public class Demo2 {
     public static void main(String[] args) {
         Car fc = new FuelCar();
         fc.accelerate();
